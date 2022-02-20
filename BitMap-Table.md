@@ -46,4 +46,4 @@ T/R - Top to Right
 | 28     | Turn T/R TL
 | 29     | Turn T/R TR
 | 30     | Turn T/R BL
-| 31     | Turn T?R BR
+| 31     | Turn T/R BR
