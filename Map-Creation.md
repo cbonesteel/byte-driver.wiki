@@ -1,3 +1,6 @@
+## How to Use
+Simply open a spreadsheet and use the table below to draw your map onto the spreadsheet. Add straights, turns, and a finish line to get started. Walls and runoff can be added as well. Once you are done, export it as a csv and place it in the bitmaps folder in the root directory. Then modify the code in main to have game state always be running, menu state to be none, and modify around 123 to initialize a bitmap with your filename.
+
 ## Legend
 R - Right
 L - Left
