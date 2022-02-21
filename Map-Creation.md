@@ -3,16 +3,27 @@ Simply open a spreadsheet and use the table below to draw your map onto the spre
 
 ## Legend
 R - Right
+
 L - Left
+
 B - Bottom
+
 T - Top
+
 BR - Bottom Right
+
 BL - Bottom Left
+
 TR - Top Right
+
 TL - Top Left
+
 B/R - Bottom to Right
+
 B/L - Bottom to Left
+
 T/L - Top to Left
+
 T/R - Top to Right
 
 ## Table
